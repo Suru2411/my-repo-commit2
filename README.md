@@ -14,7 +14,4 @@ Intro.......
 
 My clone repository personal repo
 
-this is in public because i just wanted to keep it
-
-its a error to prevent confusion
-
+this is in public because i just wanted to keep it.
